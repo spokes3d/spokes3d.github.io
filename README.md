@@ -1,6 +1,6 @@
 # spokes3d.github.io
 
-Research notes on spoke formation in magnetron discharges, built with [Astro](https://astro.build),
+The website of SPOKES3D (Simulations of Plasma spOKEs and inStabilities in 3D), built with [Astro](https://astro.build),
 [Starlight](https://starlight.astro.build) and the shared max-models theme
 [starlight-theme](https://github.com/max-models/starlight-theme), served at https://spokes3d.github.io.
 
@@ -23,35 +23,13 @@ npm run preview  # serve dist/
 
 All pages are Markdown/MDX files in `src/content/docs/`; the path of a file is its URL.
 
-| Directory | Section |
+| Path | Page |
 |---|---|
-| `index.mdx`, `about.md` | Overview, and how sources and results are marked |
-| `summaries/` | One page per paper that has been read, plus a synthesis |
-| `experiments/` | Measured properties, and the data to compare with |
-| `simulations/` | Model families, the model ladder, reference cases |
-| `questions/` | The open research questions |
-| `resources/` | Bibliography, codes and data, glossary |
-| `log/` | Dated changes |
+| `index.mdx` | The project: aims, open science, host and funding |
+| `background/` | What a spoke is, and the anatomy of a magnetron |
 
-A summary page carries its reading status as a sidebar badge:
-
-```yaml
-sidebar:
-  badge:
-    text: read        # read | abstract | cited
-    variant: success
-```
-
-## Paper overview
-
-`resources/papers.md`, `reading-queue.md`, `timeline.md` and `public/papers.bib` are generated from
-`data/papers.json`. To add a paper, append it there (give a `title`, `doi` or `arxiv` so its
-citations can be looked up; `questions` and `rung` say what it is used for) and run
-`npm run papers`. The build fails if the generated files are out of date (`npm run papers:check`).
-
-`npm run papers:update` first refreshes the citation counts from [OpenAlex](https://openalex.org)
-(needs network access). The `Update citations` workflow does this every Monday, commits the
-result to `main` and starts a deploy.
+The site is about the project. Results are studies in the
+[gallery](https://spokes3d.github.io/gallery/); paper notes and reading lists are kept elsewhere.
 
 ## Deployment
 

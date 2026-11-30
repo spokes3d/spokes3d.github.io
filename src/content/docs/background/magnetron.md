@@ -3,6 +3,7 @@ title: Anatomy of a magnetron
 description: The parts of a circular planar magnetron and the plasma regions above it, what each does, and which of them matter for spokes. Click a part of the drawing to jump to it.
 sidebar:
   order: 1
+  label: Magnetron
 ---
 
 A magnetron is a sputtering source: a plate of the material to be deposited (the **target**) is held
@@ -69,12 +70,12 @@ circular planar magnetron, not to scale. **Click a part to jump to its descripti
 A plate of the material to be sputtered, held at a negative voltage: the cathode. Ions from the
 plasma hit it and knock out atoms (**sputtering**) and, with some probability, an electron
 (**secondary-electron emission**). The sputtered atoms leave towards the substrate, and the
-secondary electrons are accelerated away from the target and sustain the discharge. Targets in
-these notes are circular, 2 to 6 inch (one is 10 cm).
+secondary electrons are accelerated away from the target and sustain the discharge. Research
+magnetrons typically have circular targets of 2 to 6 inch.
 
 - **For spokes:** the target material sets the second ionization potential and the
-  secondary-electron yield, which decide whether a spoke is diffuse or triangular
-  ([Q5](/questions/)), and the power thresholds of the spoke phases.
+  secondary-electron yield, which decide whether a spoke is diffuse or triangular,
+  and the power thresholds of the spoke phases.
 
 ### Backing plate and cooling
 
@@ -90,7 +91,7 @@ reaches through the target and forms arches in front of it. If the outer magnets
 the centre one, the magnet is called *unbalanced* and some field lines run out to the substrate.
 
 - **For spokes:** the field strength changes the thresholds and the mode number, which rises with
-  the field ([R24]; see [Measured properties](/experiments/)).
+  the field.
 
 ### Magnetic field
 
@@ -104,7 +105,7 @@ of a circular magnet. The drift loops back on itself, so the electrons circle th
 is why a magnetron makes a dense plasma at a low pressure, and why ionization happens in a ring.
 
 - **For spokes:** the E×B drift speed is ~100 km/s. A spoke rotates ~10 times slower, so it is a
-  pattern, not a bulk flow ([Q3](/questions/)).
+  pattern, not a bulk flow.
 
 ### Cathode sheath
 
@@ -116,16 +117,15 @@ the other length scales, so models usually treat it as a boundary condition.
 
 The bright, dense plasma over the racetrack. This is where the electrons gain and spend their
 energy, and where most of the gas and sputtered atoms are ionized. In the ionization region models
-used for HiPIMS it is an annulus: r = 6–20 mm and z = 2–28 mm for a 2-inch target
-([reference cases](/simulations/reference-cases/)).
+used for HiPIMS it is an annulus: r = 6–20 mm and z = 2–28 mm for a 2-inch target.
 
 The **racetrack** is the ring on the target under this region: the ions are attracted to it, so
 the target erodes there, in a groove. The plasma over it is where spokes appear.
 
 - **For spokes:** a spoke is a localized ionization zone that rotates along the racetrack, a few
-  millimetres above the target. See [Spokes in brief](/summaries/spokes-in-brief/).
+  millimetres above the target. See [Spokes](/background/spokes/).
 - **Rarefaction:** the sputtered atoms and the heating push the working gas out of this region
-  during a pulse, which changes the plasma and how spokes merge ([Q4](/questions/)).
+  during a pulse, which changes the plasma and how spokes merge.
 - **Back-attraction:** a large share of the ionized sputtered atoms is pulled back to the target
   by the cathode potential. It decides how much metal ever reaches the substrate.
 
@@ -135,7 +135,7 @@ Between the ionization region and the substrate the plasma is much less dense an
 not trapped. Ions and electrons spread by diffusion, and the share of ions in the sputtered flux
 that arrives (the **ionized flux fraction**) is set by what escapes from the ionization region.
 
-- **For spokes:** spokes appear to help metal ions get out of the ionization region [R55].
+- **For spokes:** spokes appear to help metal ions get out of the ionization region.
 
 ### Anode
 
@@ -144,7 +144,7 @@ and the chamber wall. Electrons have to cross the magnetic field to reach it, wh
 trap, so the cross-field transport is a limit on the discharge.
 
 - **For spokes:** the transport across the field is about 5 times Bohm diffusion in HiPIMS, and the
-  spoke carries the extra part ([Q7](/questions/)).
+  spoke carries the extra part.
 
 ### Substrate
 
@@ -154,8 +154,8 @@ and the ion energies there decide the film.
 
 ### Working gas and pumping
 
-The chamber is pumped and filled with a noble gas, usually argon, at a low pressure. The reference
-cases in these notes run from 0.4 to 2.7 Pa. The gas is the source of the ions that sputter; at
+The chamber is pumped and filled with a noble gas, usually argon, at a low pressure,
+typically 0.1 to a few Pa. The gas is the source of the ions that sputter; at
 high power the sputtered metal takes over (**self-sputtering**).
 
 ### Power supply
@@ -165,7 +165,7 @@ peak power densities orders of magnitude above dcMS, so that much of the sputter
 
 | | dcMS | HiPIMS |
 |---|---|---|
-| Time | steady | pulses of 40–90 µs in the [reference cases](/simulations/reference-cases/) |
+| Time | steady | pulses of tens to hundreds of µs |
 | Density at the sheath edge | ~10¹⁶ m⁻³ | up to ~10²⁰ m⁻³ |
 | Ions that sputter | mostly argon | argon and the target's own metal |
 | Spokes | one on a 2-inch target | 4–5, falling to one with current, until they disappear above ~2 kW/cm² |
@@ -184,11 +184,11 @@ ring at one time is the **mode number**.
 <a href="#target" class="part"><circle cx="180" cy="180" r="150"/></a>
 <a href="#magnets-and-yoke" class="part"><circle cx="180" cy="180" r="40"/><text x="180" y="184" text-anchor="middle">centre magnet</text></a>
 <a href="#ionization-region-and-racetrack" class="part ring"><circle cx="180" cy="180" r="95"/></a>
-<a href="/summaries/spokes-in-brief/" class="part spoke"><circle cx="180" cy="180" r="95" transform="rotate(-55 180 180)"/></a>
+<a href="/background/spokes/" class="part spoke"><circle cx="180" cy="180" r="95" transform="rotate(-55 180 180)"/></a>
 <path d="M59.7 136.2 A128 128 0 0 1 162.2 53.2" class="arrow"/>
 <path d="M233.7 149.0 A62 62 0 0 0 171.4 118.6" class="arrow"/>
 <line x1="260.8" y1="114.9" x2="400" y2="60" class="leader"/>
-<a href="/summaries/spokes-in-brief/" class="part"><text x="404" y="64">spoke</text><text x="404" y="78" class="note">a rotating ionization zone</text></a>
+<a href="/background/spokes/" class="part"><text x="404" y="64">spoke</text><text x="404" y="78" class="note">a rotating ionization zone</text></a>
 <line x1="287.6" y1="196.5" x2="400" y2="130" class="leader"/>
 <a href="#ionization-region-and-racetrack" class="part"><text x="404" y="134">racetrack</text><text x="404" y="148" class="note">the ring under the ionization region</text></a>
 <line x1="255.0" y1="309.9" x2="400" y2="200" class="leader"/>
@@ -200,25 +200,7 @@ ring at one time is the **mode number**.
 </div>
 
 The drift of the electrons in the ring is the E×B direction. Spokes rotate *with* it at high power
-and *against* it at low power ([Spokes in brief](/summaries/spokes-in-brief/)), and the speed is
+and *against* it at low power ([Spokes](/background/spokes/)), and the speed is
 about ten times below the drift speed, because a spoke is a pattern and not a flow. Which way round
 the page the E×B direction runs depends on the polarity of the magnets; the drawing takes one sense
 by convention.
-
-## What the models include
-
-| Part | 0D global model | Drift-fluid and PIC |
-|---|---|---|
-| Target | source of sputtered atoms and secondary electrons | a boundary with a secondary-electron yield |
-| Magnetic field | enters as the ionization region volume and the trapping | prescribed, in the axial-azimuthal plane |
-| Ionization region | one volume, with an ionization and a back-attraction probability | resolved |
-| Racetrack curvature | not applicable | neglected: a periodic slab |
-| Anode and substrate | loss terms | boundaries |
-
-The models and their status are in the [model ladder](/simulations/model-ladder/). The curvature of
-the racetrack is out of scope, so effects of the corners seen on rectangular magnetrons cannot be
-represented ([HiPIMS density](/simulations/hipims-density/)).
-
-## Terms
-
-[Glossary](/resources/glossary/) has the definitions of the terms in bold on this page.

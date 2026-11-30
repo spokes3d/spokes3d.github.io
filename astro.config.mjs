@@ -12,29 +12,15 @@ export default defineDocs({
 	branch: 'main',
 	title: 'spokes3d',
 	description:
-		'Research notes on spoke formation in magnetron discharges: experiments, simulations, open questions and resources.',
+		'SPOKES3D: fully kinetic 3D simulations of the rotating ionization zones (spokes) in magnetron discharges.',
 	nav: [
-		{ label: 'Summaries', link: '/summaries/' },
-		{ label: 'Experiments', link: '/experiments/' },
-		{ label: 'Simulations', link: '/simulations/' },
-		{ label: 'Open questions', link: '/questions/' },
-		{ label: 'Resources', link: '/resources/' },
-		{ label: 'Log', link: '/log/' },
+		{ label: 'Background', link: '/background/spokes/' },
+		{ label: 'Gallery', link: 'https://spokes3d.github.io/gallery/' },
 	],
 	sidebar: [
-		{
-			label: 'Start here',
-			items: [
-				{ label: 'Overview', link: '/' },
-				{ label: 'About these notes', slug: 'about' },
-			],
-		},
-		{ label: 'Summaries', items: [{ autogenerate: { directory: 'summaries' } }] },
-		{ label: 'Experiments', items: [{ autogenerate: { directory: 'experiments' } }] },
-		{ label: 'Simulations', items: [{ autogenerate: { directory: 'simulations' } }] },
-		{ label: 'Open questions', items: [{ autogenerate: { directory: 'questions' } }] },
-		{ label: 'Resources', items: [{ autogenerate: { directory: 'resources' } }] },
-		{ label: 'Log', items: [{ autogenerate: { directory: 'log' } }] },
+		{ label: 'Overview', link: '/' },
+		{ label: 'Background', items: [{ autogenerate: { directory: 'background' } }] },
+		{ label: 'Gallery', link: 'https://spokes3d.github.io/gallery/' },
 	],
 	starlight: {
 		social: [{ icon: 'github', label: 'GitHub', href: github }],
