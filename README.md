@@ -25,8 +25,18 @@ All pages are Markdown/MDX files in `src/content/docs/`; the path of a file is i
 
 | Path | Page |
 |---|---|
-| `index.mdx` | The project: aims, open science, host and funding |
+| `index.mdx` | The project: aims, the latest gallery studies, open science, host and funding |
+| `news.md` | Dated news, newest first: add an entry at the top |
 | `background/` | What a spoke is, and the anatomy of a magnetron |
+| `code.mdx` | SAPIC, its verification and the verification studies of the gallery |
+| `publications.md` | Papers, talks and posters, data and software |
+
+The gallery cards (home page, Code) come from `src/data/gallery.json`, written by
+`npm run gallery` (`scripts/gallery.mjs`) from the public studies of
+[spokes3d/gallery](https://github.com/spokes3d/gallery) and their front figures on the deployed
+gallery. The deploy workflow runs it before every build and daily, so new public studies appear
+without editing this site; the figures load from the gallery site, so they show only when
+deployed. Behind a proxy, run it with `NODE_USE_ENV_PROXY=1`.
 
 The site is about the project. Results are studies in the
 [gallery](https://spokes3d.github.io/gallery/); paper notes and reading lists are kept elsewhere.
