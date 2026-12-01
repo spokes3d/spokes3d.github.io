@@ -5,6 +5,8 @@ sidebar:
   order: 0
 ---
 
+import PlotlyFigure from '@max-models/starlight-theme/components/PlotlyFigure.astro';
+
 A magnetron sputters a target (the cathode) with ions from a plasma held in front of it by a
 magnetic field. Magnets behind the target make a closed tunnel of field lines parallel to its
 surface over a ring, the racetrack. The electrons are magnetized and drift around the racetrack
@@ -26,6 +28,13 @@ and the target material:
 - in HiPIMS several spokes rotate *with* it, and their number falls as the current rises;
 - at very high power the plasma turns homogeneous again;
 - spokes are diffuse or triangular depending on the target material.
+
+<PlotlyFigure
+	src="/gallery/studies/rotating-spoke-test-electrons/plot-1.plotly.json"
+	caption="Three spokes rotating along the racetrack, seen from above: the plasma potential and test electrons coloured by their energy, over one period (press Play). The spokes are prescribed, not computed; from the gallery study Rotating-spoke test electrons."
+/>
+
+The figure is from the [gallery](https://spokes3d.github.io/gallery/studies/rotating-spoke-test-electrons/).
 
 ## Why they matter
 

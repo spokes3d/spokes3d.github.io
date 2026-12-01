@@ -46,6 +46,9 @@ circular planar magnetron, not to scale. **Click a part to jump to its descripti
 .magnetron-figure .part circle { fill: var(--sl-color-gray-5); stroke: var(--sl-color-gray-3); }
 .magnetron-figure .part.ring circle { fill: none; stroke: color-mix(in srgb, var(--sl-color-accent) 35%, transparent); stroke-width: 30; }
 .magnetron-figure .part.spoke circle { fill: none; stroke: var(--sl-color-accent); stroke-width: 30; stroke-dasharray: 90 507; }
+.magnetron-figure .spoke-rotor { transform-box: view-box; transform-origin: 180px 180px; animation: spoke-turn 8s linear infinite; }
+@keyframes spoke-turn { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .magnetron-figure .spoke-rotor { animation: none; } }
 .magnetron-figure .arrow { fill: none; stroke: var(--sl-color-text); stroke-width: 2; marker-end: url(#head); }
 .magnetron-figure marker path { fill: var(--sl-color-text); }
 .magnetron-figure .leader { stroke: var(--sl-color-gray-3); }
@@ -184,10 +187,9 @@ ring at one time is the **mode number**.
 <a href="#target" class="part"><circle cx="180" cy="180" r="150"/></a>
 <a href="#magnets-and-yoke" class="part"><circle cx="180" cy="180" r="40"/><text x="180" y="184" text-anchor="middle">centre magnet</text></a>
 <a href="#ionization-region-and-racetrack" class="part ring"><circle cx="180" cy="180" r="95"/></a>
-<a href="/background/spokes/" class="part spoke"><circle cx="180" cy="180" r="95" transform="rotate(-55 180 180)"/></a>
+<a href="/background/spokes/" class="part spoke"><g class="spoke-rotor"><circle cx="180" cy="180" r="95" transform="rotate(-55 180 180)"/></g></a>
 <path d="M59.7 136.2 A128 128 0 0 1 162.2 53.2" class="arrow"/>
 <path d="M233.7 149.0 A62 62 0 0 0 171.4 118.6" class="arrow"/>
-<line x1="260.8" y1="114.9" x2="400" y2="60" class="leader"/>
 <a href="/background/spokes/" class="part"><text x="404" y="64">spoke</text><text x="404" y="78" class="note">a rotating ionization zone</text></a>
 <line x1="287.6" y1="196.5" x2="400" y2="130" class="leader"/>
 <a href="#ionization-region-and-racetrack" class="part"><text x="404" y="134">racetrack</text><text x="404" y="148" class="note">the ring under the ionization region</text></a>
@@ -199,7 +201,8 @@ ring at one time is the **mode number**.
 </svg>
 </div>
 
-The drift of the electrons in the ring is the E×B direction. Spokes rotate *with* it at high power
+The drawing shows the high-power case: one spoke turning with the E×B drift, slowed down a
+lot. The drift of the electrons in the ring is the E×B direction. Spokes rotate *with* it at high power
 and *against* it at low power ([Spokes](/background/spokes/)), and the speed is
 about ten times below the drift speed, because a spoke is a pattern and not a flow. Which way round
 the page the E×B direction runs depends on the polarity of the magnets; the drawing takes one sense

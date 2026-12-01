@@ -15,6 +15,8 @@ hero:
 ---
 
 import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import GalleryGrid from '@max-models/starlight-theme/components/GalleryGrid.astro';
+import gallery from '../../data/gallery.json';
 
 In a magnetron discharge the plasma above the target is not uniform. It breaks up into
 **spokes**: ionization zones a few millimetres above the racetrack that rotate along it at
@@ -39,18 +41,25 @@ structure. SPOKES3D simulates a magnetron discharge in full 3D.
 	</Card>
 </CardGrid>
 
+## Latest from the gallery
+
+<GalleryGrid items={gallery.slice(0, 4)} filter={false} />
+
+[All studies in the gallery](https://spokes3d.github.io/gallery/studies/)
+
 ## Open science
 
 The code will be released as open source, and the input decks and data published with the
 papers. Verification cases and results appear in the [gallery](https://spokes3d.github.io/gallery/)
-as they become public.
+as they become public; papers, talks and data are listed under [Publications](/publications/).
 
 ## Learn more
 
 <CardGrid>
 	<LinkCard title="Spokes" href="/background/spokes/" description="What a spoke is, what is known about it, and why 3D matters." />
 	<LinkCard title="Anatomy of a magnetron" href="/background/magnetron/" description="The parts of a magnetron and the plasma regions above it, as a clickable drawing." />
-	<LinkCard title="Gallery" href="https://spokes3d.github.io/gallery/" description="The computational studies of the project: verification cases and results." />
+	<LinkCard title="Code" href="/code/" description="SAPIC, the 3D PIC-MCC code of the project, and how it is verified." />
+	<LinkCard title="News" href="/news/" description="What is new in the project." />
 </CardGrid>
 
 ## The project
