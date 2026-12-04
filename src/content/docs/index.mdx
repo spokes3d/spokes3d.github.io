@@ -1,68 +1,15 @@
 ---
 title: SPOKES3D
-description: Simulations of Plasma spOKEs and inStabilities in 3D. Fully kinetic 3D simulations of the rotating ionization zones (spokes) in magnetron discharges.
+description: The website of SPOKES3D, Simulations of Plasma spOKEs and inStabilities in 3D.
 template: splash
 hero:
-  tagline: Simulations of Plasma spOKEs and inStabilities in 3D. Fully kinetic 3D simulations of the rotating ionization zones in magnetron discharges, to find what forms them and how they carry electrons across the magnetic field.
-  actions:
-    - text: What a spoke is
-      link: /background/spokes/
-      icon: right-arrow
-    - text: Results gallery
-      link: https://spokes3d.github.io/gallery/
-      icon: external
-      variant: secondary
+  tagline: Simulations of Plasma spOKEs and inStabilities in 3D.
 ---
 
-import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
-import GalleryGrid from '@max-models/starlight-theme/components/GalleryGrid.astro';
-import gallery from '../../data/gallery.json';
+Welcome to the website of the SPOKES3D project.
 
-In a magnetron discharge the plasma above the target is not uniform. It breaks up into
-**spokes**: ionization zones a few millimetres above the racetrack that rotate along it at
-kilometres per second. They carry much of the electron current across the magnetic field, which
-sets the discharge voltage and efficiency, and they steer the ions that reach the substrate. What
-forms them, and how they move electrons across the field, is still open.
-
-Simulations of spokes have so far been two-dimensional, and a spoke is a three-dimensional
-structure. SPOKES3D simulates a magnetron discharge in full 3D.
-
-## Aims
-
-<CardGrid>
-	<Card title="The model" icon="laptop">
-		A 3D particle-in-cell code with Monte Carlo collisions and adaptive mesh refinement, running
-		on GPUs, that resolves the electron gyromotion and the E×B, ∇B and radial drifts without
-		scaled constants.
-	</Card>
-	<Card title="The physics" icon="magnifier">
-		How spokes form, grow and saturate; what sets their direction, speed, number and shape; and
-		how they and the smaller-scale instabilities move electrons out of the magnetic trap.
-	</Card>
-</CardGrid>
-
-## Latest from the gallery
-
-<GalleryGrid items={gallery.slice(0, 4)} filter={false} />
-
-[All studies in the gallery](https://spokes3d.github.io/gallery/studies/)
-
-## Open science
-
-The code will be released as open source, and the input decks and data published with the
-papers. Verification cases and results appear in the [gallery](https://spokes3d.github.io/gallery/)
-as they become public; papers, talks and data are listed under [Publications](/publications/).
-
-## Learn more
-
-<CardGrid>
-	<LinkCard title="Spokes" href="/background/spokes/" description="What a spoke is, what is known about it, and why 3D matters." />
-	<LinkCard title="Anatomy of a magnetron" href="/background/magnetron/" description="The parts of a magnetron and the plasma regions above it, as a clickable drawing." />
-	<LinkCard title="Code" href="/code/" description="SAPIC, the 3D PIC-MCC code of the project, and how it is verified." />
-	<LinkCard title="News" href="/news/" description="What is new in the project." />
-</CardGrid>
-
-## The project
+This page is a placeholder. Public figures, an explanation of magnetron discharges and the results
+of the project will appear here as the project progresses.
 
 SPOKES3D runs for 24 months from December 2026 at LPGP (CNRS / Université Paris-Saclay), as a
 project of the STARPHY programme, a Marie Skłodowska-Curie COFUND action.
