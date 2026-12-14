@@ -35,7 +35,8 @@ missing release or asset fails the build.
 
 To add a communication, create its release from the private `spokes3d/communications` repository
 (`make release`), add the tag to `communications.json`, and push. To remove one, delete the
-release and its tag.
+release and its tag. When you update an existing release, re-run the deploy with
+`gh workflow run deploy.yml`.
 
 ## Deployment
 
