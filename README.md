@@ -25,6 +25,18 @@ The site is a single landing page, `src/content/docs/index.mdx`: a welcome to th
 note that figures, an explanation of magnetrons and results will appear later. Further pages are
 Markdown/MDX files in `src/content/docs/`; the path of a file is its URL.
 
+## Communications
+
+Talks and posters are published as releases of this repository. `communications.json` lists the
+release tags; `scripts/communications.py` downloads each release's assets into
+`public/communications/<tag>/` and writes the pages under `src/content/docs/communications/`
+(both generated and ignored by git). `npm run dev` and `npm run build` run the script first, so a
+missing release or asset fails the build.
+
+To add a communication, create its release from the private `spokes3d/communications` repository
+(`make release`), add the tag to `communications.json`, and push. To remove one, delete the
+release and its tag.
+
 ## Deployment
 
 `.github/workflows/deploy.yml` builds the site and deploys it to GitHub Pages on every push to

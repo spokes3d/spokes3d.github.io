@@ -14,7 +14,10 @@ export default defineDocs({
 	description:
 		'SPOKES3D: Simulations of Plasma spOKEs and inStabilities in 3D.',
 	nav: [],
-	sidebar: [{ label: 'Overview', link: '/' }],
+	sidebar: [
+		{ label: 'Overview', link: '/' },
+		{ label: 'Communications', link: '/communications/' },
+	],
 	starlight: {
 		social: [{ icon: 'github', label: 'GitHub', href: github }],
 		editLink: { baseUrl: `${github}/spokes3d.github.io/edit/main/` },
