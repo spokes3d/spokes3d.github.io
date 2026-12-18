@@ -1,8 +1,8 @@
 // @ts-check
-// The shared max-models setup (@max-models/starlight-theme), adapted to an organisation site: served
+// The shared max-models setup (@max-models/maxpages), adapted to an organisation site: served
 // at the root of spokes3d.github.io instead of under /<repo>/, from main, with edit links to the
 // repository root (the theme assumes a docs/ folder).
-import { defineDocs } from '@max-models/starlight-theme';
+import { defineDocs } from '@max-models/maxpages';
 
 const github = 'https://github.com/spokes3d';
 
